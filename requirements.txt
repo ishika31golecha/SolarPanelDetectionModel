@@ -1,0 +1,43 @@
+# tensorflow-cpu==2.10.0
+# keras==2.10.0
+# numpy==1.23.5
+# h5py==3.7.0
+
+# fastapi==0.103.0
+# uvicorn==0.22.0
+
+# pillow==9.5.0
+
+
+
+
+# -------------------------
+# ML MODEL (TensorFlow CPU)
+# -------------------------
+tensorflow-cpu==2.10.0
+keras==2.10.0
+numpy==1.23.5
+h5py==3.7.0
+
+# -------------------------
+# Backend Framework
+# -------------------------
+fastapi==0.103.0
+uvicorn==0.22.0
+
+# -------------------------
+# Pydantic (IMPORTANT)
+# FastAPI 0.103 requires Pydantic v1 on Python 3.9
+# -------------------------
+pydantic==1.10.13
+
+# -------------------------
+# Image Processing
+# -------------------------
+pillow==9.5.0
+
+# -------------------------
+# Extra (optional but safe)
+# -------------------------
+requests==2.31.0
+python-multipart==0.0.6
